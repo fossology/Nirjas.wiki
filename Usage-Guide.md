@@ -25,7 +25,7 @@ Apart from that, the library serves you with all the required metadata about you
 
 - To extract only source code (excludes commented part) out of a file
 
-`nirjas -i <target file> <new file name including extension>`
+`nirjas -i <target file> -s <new file name including extension>`
 
 or for default file generation (default file: source.txt)
 
