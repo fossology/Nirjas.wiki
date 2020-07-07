@@ -1,3 +1,5 @@
+**Nirjas is a welcoming, inclusive project, and we have lots of different ways of staying in touch!**
+
 The following table lists the main sources of information as well as the main ways to contact the FOSSology/Nirjas community
 
 | Name | URL | Remarks |
