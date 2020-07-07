@@ -1,4 +1,4 @@
-# Contributing
+<h1 align="center"> Contributing </h1>
 
 Nirjas welcomes any form of contribution or suggestions. :rocket: 
 
@@ -63,7 +63,7 @@ deactivate
 ***
 
 
-## Report a valid issue  :receipt: 
+<h2 align="center"> Report a valid issue  :receipt: </h2>
 
 Nirjas uses [GitHub's issue tracker](https://github.com/fossology/nirjas/issues). All bugs and enhancements should be listed so that we don't lose track of them, can prioritize and assign them to the relevant developer or maintainer.
 
@@ -135,7 +135,7 @@ Allowed types:
 *   **test**: Adding missing tests
 *   **chore**: Changes to the build process or auxiliary tools and libraries such as documentation generation
 
-### Making a change with a pull request :heavy_check_mark: 
+<h2 align="center"> Making a change with a pull request :heavy_check_mark: </h2>
 
 Pull requests with patches, improvements and new features are a great help. 
 
@@ -193,7 +193,7 @@ Success!! :tada:  Well done! :bowing_man:
 ***
 
 
-## A Special Note :writing_hand: 
+<h2 align="center">A Special Note :writing_hand: </h2>
 
 Thank you for reading through and we look forward to your valuable contribution! :smiley:  
 
